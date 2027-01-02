@@ -138,7 +138,7 @@
 <body class="selection:bg-forest-black selection:text-winter-white">
 
   <!-- =====================================================================
-1. NAVIGATION BAR
+       1. NAVIGATION BAR
        Mobile: Centered enlarged logo (+30%) | Desktop: Enlarged logo (+25%)
   ===================================================================== -->
   <header class="sticky top-0 z-50 bg-bright-white/95 backdrop-blur-md border-b hairline">
@@ -202,7 +202,7 @@
   </header>
 
   <!-- =====================================================================
-2. CENTERED HERO INTRO
+       2. CENTERED HERO INTRO
   ===================================================================== -->
   <section class="relative overflow-hidden bg-gradient-to-b from-bright-white to-winter-white pt-12 sm:pt-16 pb-4 px-5 text-center">
     <!-- Delicate Sharp Fine-Line Fern Watermark -->
@@ -249,7 +249,7 @@
   </section>
 
   <!-- =====================================================================
-3. APPLE-STYLE SCROLL-DRIVEN VENDING MACHINE & EXPLODED KIT VIEW
+       3. APPLE-STYLE SCROLL-DRIVEN VENDING MACHINE & EXPLODED KIT VIEW
        Every brown box features The Diaper Stop logo on top, label above number
   ===================================================================== -->
   <section id="scroll-stage" class="bg-winter-white border-b hairline">
@@ -290,7 +290,7 @@
               <div class="glass-sheen w-1/3 h-full bg-gradient-to-r from-transparent via-white/15 to-transparent"></div>
             </div>
 
-            <!-- 4x4 Grid Rendered by JS (Logo on top, Label above Number/Letter below) -->
+            <!-- 4x4 Grid Rendered by JS (Enlarged Logo on top, Label & Badge pulled up) -->
             <div id="machineBoxesGrid" class="grid grid-cols-4 gap-2 relative z-10"></div>
           </div>
 
@@ -363,7 +363,7 @@
   </section>
 
   <!-- =====================================================================
-4. VALUES STRIP — "OUR PROMISE"
+       4. VALUES STRIP — "OUR PROMISE"
        Clean Scandinavian 4-column hairline grid
   ===================================================================== -->
   <section id="our-values" class="bg-bright-white border-b hairline">
@@ -412,7 +412,7 @@
   </section>
 
   <!-- =====================================================================
-5. WHAT WE OFFER (SIZES & ESSENTIALS)
+       5. WHAT WE OFFER (SIZES & ESSENTIALS)
   ===================================================================== -->
   <section id="what-we-offer" class="bg-winter-white border-b hairline relative overflow-hidden">
     <svg class="pointer-events-none absolute -bottom-10 right-6 w-56 h-72 text-forest-black/[0.04]" viewBox="0 0 120 180" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
@@ -486,7 +486,7 @@
   </section>
 
   <!-- =====================================================================
-6. WHERE YOU'LL FIND US (LOCATIONS)
+       6. WHERE YOU'LL FIND US (LOCATIONS)
   ===================================================================== -->
   <section id="locations" class="bg-bright-white border-b hairline">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-20 lg:py-28">
@@ -581,7 +581,7 @@
   </section>
 
   <!-- =====================================================================
-7. OUR STORY — "FROM ONE ADVENTURE-LOVING MOM TO ANOTHER"
+       7. OUR STORY — "FROM ONE ADVENTURE-LOVING MOM TO ANOTHER"
   ===================================================================== -->
   <section id="our-story" class="bg-winter-white border-b hairline relative">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-20 lg:py-28">
@@ -665,7 +665,7 @@
   </section>
 
   <!-- =====================================================================
-8. PARTNER / HOST A MACHINE CALLOUT BAND
+       8. PARTNER / HOST A MACHINE CALLOUT BAND
   ===================================================================== -->
   <section class="bg-forest-black text-winter-white border-b hairline-light">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-20 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 reveal">
@@ -685,7 +685,7 @@
   </section>
 
   <!-- =====================================================================
-9. MINIMALIST FOOTER WITH EXACT ARCHED LOGO
+       9. MINIMALIST FOOTER WITH EXACT ARCHED LOGO
   ===================================================================== -->
   <footer class="bg-forest-black text-winter-white relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-16">
@@ -837,7 +837,7 @@
     document.getElementById('mobileMenuBtn').addEventListener('click', toggleMobileMenu);
 
     // 0. RENDER 4x4 VENDING MACHINE BOXES
-    // Every brown box has The Diaper Stop logo at the top, label above number/letter below
+    // Enlarged logo (+30%) on top, label & badge pulled up (~25% closer)
     const machineBoxes = [
       { topLabel: 'SIZE', value: '1', bg: '#CFE5F5' },
       { topLabel: 'SIZE', value: '1', bg: '#CFE5F5' },
@@ -858,18 +858,18 @@
     ];
 
     document.getElementById('machineBoxesGrid').innerHTML = machineBoxes.map((b) => `
-      <div class="aspect-[3/4] rounded-[4px] bg-gradient-to-b from-[#CCA67B] to-[#B88F63] border ${b.highlight ? 'border-winter-white ring-2 ring-winter-white/80 shadow-md' : 'border-[#8D6C47]/50'} flex flex-col items-center justify-between py-1.5 px-1">
-        <!-- Mini Arched The Diaper Stop Logo -->
-        <svg class="w-7 h-7 text-forest-black shrink-0" viewBox="0 0 140 140" fill="none" aria-hidden="true">
-          <path d="M 26,56 A 46,46 0 0,1 114,56" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      <div class="aspect-[3/4] rounded-[4px] bg-gradient-to-b from-[#CCA67B] to-[#B88F63] border ${b.highlight ? 'border-winter-white ring-2 ring-winter-white/80 shadow-md' : 'border-[#8D6C47]/50'} flex flex-col items-center justify-start pt-1.5 pb-1 px-0.5 gap-0.5">
+        <!-- Enlarged Arched The Diaper Stop Logo (+30%) -->
+        <svg class="w-9 h-9 text-forest-black shrink-0 -mb-0.5" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+          <path d="M 26,56 A 46,46 0 0,1 114,56" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/>
           <text x="70" y="54" text-anchor="middle" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="600" letter-spacing="1.2">THE</text>
           <text x="70" y="77" text-anchor="middle" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="25" font-weight="800" letter-spacing="0.8">DIAPER</text>
           <text x="70" y="99" text-anchor="middle" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="600" letter-spacing="1.4">STOP</text>
         </svg>
-        <!-- Label Above Number / Letter -->
-        <div class="flex flex-col items-center gap-0.5 leading-none pb-0.5">
-          <span class="text-[5.5px] uppercase tracking-[0.12em] font-bold text-forest-black/85">${b.topLabel}</span>
-          <span style="background-color: ${b.bg};" class="w-5 h-5 rounded-[3px] text-forest-black text-[11px] font-extrabold flex items-center justify-center shadow-sm border border-forest-black/15">${b.value}</span>
+        <!-- Label & Badge Pulled Up ~25% Closer to Logo -->
+        <div class="flex flex-col items-center gap-0.5 leading-none -mt-1">
+          <span class="text-[6.5px] uppercase tracking-[0.1em] font-bold text-forest-black/90">${b.topLabel}</span>
+          <span style="background-color: ${b.bg};" class="w-[22px] h-[22px] rounded-[3px] text-forest-black text-[12px] font-extrabold flex items-center justify-center shadow-sm border border-forest-black/15">${b.value}</span>
         </div>
       </div>
     `).join('');
