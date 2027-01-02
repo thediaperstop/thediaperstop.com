@@ -794,7 +794,7 @@
   </footer>
 
   <!-- =====================================================================
-       PARTNER INQUIRY MODAL (Routes to partnerships@thediaperstop.com)
+       PARTNER INQUIRY MODAL (Direct Web3Forms -> partnerships@thediaperstop.com)
   ===================================================================== -->
   <div id="partnerModal" class="hidden fixed inset-0 z-50 bg-forest-black/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-winter-white border hairline rounded-3xl max-w-md w-full p-7 sm:p-9 shadow-2xl relative">
@@ -812,15 +812,15 @@
         <form onsubmit="submitPartnerForm(event)" class="space-y-4">
           <div>
             <label class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Your Name</label>
-            <input type="text" required placeholder="Jane Doe" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
+            <input type="text" name="name" required placeholder="Jane Doe" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
           </div>
           <div>
             <label class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Venue / Organization</label>
-            <input type="text" required placeholder="Botanical Gardens, Hotel, Museum..." class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
+            <input type="text" name="venue" required placeholder="Botanical Gardens, Hotel, Museum..." class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
           </div>
           <div>
             <label class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Email</label>
-            <input type="email" required placeholder="hello@yourspace.com" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
+            <input type="email" name="email" required placeholder="hello@yourspace.com" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
           </div>
           <button type="submit" class="w-full bg-forest-black text-winter-white text-xs uppercase tracking-[0.16em] font-medium py-4 rounded-full hover:bg-forest-deep transition-colors mt-2">
             Send Inquiry
@@ -832,9 +832,9 @@
         <div class="w-12 h-12 rounded-full bg-forest-black text-winter-white mx-auto flex items-center justify-center">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
         </div>
-        <h3 class="font-serif-editorial text-2xl text-forest-black">Draft Ready.</h3>
+        <h3 class="font-serif-editorial text-2xl text-forest-black">Message Sent.</h3>
         <p class="text-sm text-forest-black/75 font-light">
-          Your email app should open addressed to <span class="font-medium text-forest-black">partnerships@thediaperstop.com</span>.
+          Thank you for reaching out—your inquiry has been delivered to our partnerships team.
         </p>
         <button onclick="closePartnerModal()" class="bg-forest-black text-winter-white text-xs uppercase tracking-[0.16em] px-6 py-3 rounded-full">
           Return to Site
@@ -844,7 +844,7 @@
   </div>
 
   <!-- =====================================================================
-       CONNECT WITH US MODAL (Routes to hello@thediaperstop.com)
+       CONNECT WITH US MODAL (Direct Web3Forms -> hello@thediaperstop.com)
   ===================================================================== -->
   <div id="connectModal" class="hidden fixed inset-0 z-50 bg-forest-black/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-winter-white border hairline rounded-3xl max-w-md w-full p-7 sm:p-9 shadow-2xl relative">
@@ -862,15 +862,15 @@
         <form onsubmit="submitConnectForm(event)" class="space-y-4">
           <div>
             <label for="connectName" class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Your Name</label>
-            <input type="text" id="connectName" required placeholder="Jane Doe" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
+            <input type="text" id="connectName" name="name" required placeholder="Jane Doe" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
           </div>
           <div>
             <label for="connectEmail" class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Your Email</label>
-            <input type="email" id="connectEmail" required placeholder="you@example.com" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
+            <input type="email" id="connectEmail" name="email" required placeholder="you@example.com" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
           </div>
           <div>
             <label for="connectMessage" class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Message</label>
-            <textarea id="connectMessage" rows="4" required placeholder="Share your thoughts or suggestions..." class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black resize-y"></textarea>
+            <textarea id="connectMessage" name="message" rows="4" required placeholder="Share your thoughts or suggestions..." class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black resize-y"></textarea>
           </div>
           <button type="submit" class="w-full bg-forest-black text-winter-white text-xs uppercase tracking-[0.16em] font-medium py-4 rounded-full hover:bg-forest-deep transition-colors mt-2">
             Send Message
@@ -882,9 +882,9 @@
         <div class="w-12 h-12 rounded-full bg-forest-black text-winter-white mx-auto flex items-center justify-center">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
         </div>
-        <h3 class="font-serif-editorial text-2xl text-forest-black">Draft Ready.</h3>
+        <h3 class="font-serif-editorial text-2xl text-forest-black">Message Sent.</h3>
         <p class="text-sm text-forest-black/75 font-light">
-          Your email app should open addressed to <span class="font-medium text-forest-black">hello@thediaperstop.com</span>.
+          Thank you for connecting—we've received your message and will follow up soon.
         </p>
         <button onclick="closeConnectModal()" class="bg-forest-black text-winter-white text-xs uppercase tracking-[0.16em] px-6 py-3 rounded-full">
           Return to Site
@@ -894,7 +894,7 @@
   </div>
 
   <!-- =====================================================================
-       JAVASCRIPT: Scroll Choreography, What We Offer Pills, Locations & Modals
+       JAVASCRIPT: Scroll Choreography, What We Offer Pills, Locations & Web3Forms
   ===================================================================== -->
   <script>
     function toggleMobileMenu() {
@@ -1027,7 +1027,7 @@
       reader.readAsDataURL(file);
     }
 
-    // 5. PARTNER MODAL (Routes to partnerships@thediaperstop.com)
+    // 5. PARTNER MODAL — Direct Web3Forms send to partnerships@thediaperstop.com
     function openPartnerModal() {
       document.getElementById('partnerModal').classList.remove('hidden');
       document.getElementById('partnerFormWrap').classList.remove('hidden');
@@ -1036,23 +1036,49 @@
     function closePartnerModal() {
       document.getElementById('partnerModal').classList.add('hidden');
     }
-    function submitPartnerForm(e) {
+    async function submitPartnerForm(e) {
       e.preventDefault();
-      const inputs = e.target.querySelectorAll('input');
-      const name = inputs[0]?.value.trim() || '';
-      const venue = inputs[1]?.value.trim() || '';
-      const email = inputs[2]?.value.trim() || '';
+      const form = e.target;
+      const btn = form.querySelector('button[type="submit"]');
+      const originalText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
 
-      const subject = `Host a Machine Inquiry — ${venue || name}`;
-      const body = `Name: ${name}\nVenue / Organization: ${venue}\nEmail: ${email}\n\nI'm interested in hosting The Diaper Stop.`;
+      const name = form.querySelector('input[name="name"]').value.trim();
+      const venue = form.querySelector('input[name="venue"]').value.trim();
+      const email = form.querySelector('input[name="email"]').value.trim();
 
-      document.getElementById('partnerFormWrap').classList.add('hidden');
-      document.getElementById('partnerSuccess').classList.remove('hidden');
+      const payload = {
+        access_key: '6c4a4b64-b987-4736-94e3-8f0ac6cc48bb',
+        subject: `Host a Machine Inquiry — ${venue || name}`,
+        from_name: name,
+        venue: venue,
+        email: email,
+        message: `New partnership inquiry from ${name} (${venue}). Reply to: ${email}`
+      };
 
-      window.location.href = `mailto:partnerships@thediaperstop.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          form.reset();
+          document.getElementById('partnerFormWrap').classList.add('hidden');
+          document.getElementById('partnerSuccess').classList.remove('hidden');
+        } else {
+          alert('Something went wrong sending your inquiry. Please try again.');
+        }
+      } catch {
+        alert('Network error. Please try again.');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = originalText;
+      }
     }
 
-    // 6. CONNECT WITH US MODAL (Routes to hello@thediaperstop.com)
+    // 6. CONNECT WITH US MODAL — Direct Web3Forms send to hello@thediaperstop.com
     function openConnectModal() {
       document.getElementById('connectModal').classList.remove('hidden');
       document.getElementById('connectFormWrap').classList.remove('hidden');
@@ -1061,19 +1087,45 @@
     function closeConnectModal() {
       document.getElementById('connectModal').classList.add('hidden');
     }
-    function submitConnectForm(e) {
+    async function submitConnectForm(e) {
       e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('button[type="submit"]');
+      const originalText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+
       const name = document.getElementById('connectName').value.trim();
       const email = document.getElementById('connectEmail').value.trim();
       const message = document.getElementById('connectMessage').value.trim();
 
-      const subject = `Connect With Us — ${name}`;
-      const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+      const payload = {
+        access_key: 'a81e3c68-19ca-4492-b480-d9e40093845e',
+        subject: `Connect With Us — ${name}`,
+        from_name: name,
+        email: email,
+        message: message
+      };
 
-      document.getElementById('connectFormWrap').classList.add('hidden');
-      document.getElementById('connectSuccess').classList.remove('hidden');
-
-      window.location.href = `mailto:hello@thediaperstop.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          form.reset();
+          document.getElementById('connectFormWrap').classList.add('hidden');
+          document.getElementById('connectSuccess').classList.remove('hidden');
+        } else {
+          alert('Something went wrong sending your message. Please try again.');
+        }
+      } catch {
+        alert('Network error. Please try again.');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = originalText;
+      }
     }
 
     // 7. SCROLL REVEAL
@@ -1086,3 +1138,4 @@
   </script>
 </body>
 </html>
+```[cite: 13, 14]
