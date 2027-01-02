@@ -129,7 +129,7 @@
 <body class="selection:bg-forest-black selection:text-winter-white">
 
   <!-- =====================================================================
-1. NAVIGATION BAR
+       1. NAVIGATION BAR
        Bright white, hairline border, exact arched SVG logo & pill CTA
   ===================================================================== -->
   <header class="sticky top-0 z-50 bg-bright-white/95 backdrop-blur-md border-b hairline">
@@ -193,7 +193,7 @@
   </header>
 
   <!-- =====================================================================
-2. CENTERED HERO INTRO
+       2. CENTERED HERO INTRO
   ===================================================================== -->
   <section class="relative overflow-hidden bg-gradient-to-b from-bright-white to-winter-white pt-14 sm:pt-20 pb-8 px-5 text-center">
     <!-- Delicate Sharp Fine-Line Fern Watermark -->
@@ -219,18 +219,18 @@
       </h1>
 
       <p class="text-base sm:text-lg text-forest-black/75 leading-relaxed font-light max-w-2xl mx-auto">
-        Welcome to the Diaper Stop. We provide clean, quality diapers and wipes in the places you like to go. 
+        Welcome to the Diaper Stop. We provide clean, quality diapers and wipes in the places you like to go.
       </p>
 
-      <!-- Updated CTA Block -->
+      <!-- Connect with Us CTA Block -->
       <div class="flex flex-col items-center justify-center gap-3 pt-2">
         <p class="text-sm text-forest-black/70 font-light">
           <span class="font-medium text-forest-black">Have a suggestion?</span> Help us learn as we grow.
         </p>
-        <a href="connect.html" class="inline-flex items-center gap-2.5 bg-forest-black text-winter-white text-xs sm:text-sm uppercase tracking-[0.14em] font-medium px-7 py-4 rounded-full hover:bg-forest-deep transition-all duration-300 shadow-sm">
+        <button type="button" onclick="openConnectModal()" class="inline-flex items-center gap-2.5 bg-forest-black text-winter-white text-xs sm:text-sm uppercase tracking-[0.14em] font-medium px-7 py-4 rounded-full hover:bg-forest-deep transition-all duration-300 shadow-sm">
           <span>Connect with Us</span>
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-        </a>
+        </button>
       </div>
 
       <p class="text-[11px] uppercase tracking-[0.2em] text-moss-sage pt-3">
@@ -240,7 +240,7 @@
   </section>
 
   <!-- =====================================================================
-3. APPLE-STYLE SCROLL-DRIVEN VENDING MACHINE & EXPLODED KIT VIEW
+       3. APPLE-STYLE SCROLL-DRIVEN VENDING MACHINE & EXPLODED KIT VIEW
        No clicking required — all sizes clearly visible from outside
   ===================================================================== -->
   <section id="scroll-stage" class="bg-winter-white border-b hairline">
@@ -417,7 +417,7 @@
   </section>
 
   <!-- =====================================================================
-4. VALUES STRIP — "OUR PROMISE"
+       4. VALUES STRIP — "OUR PROMISE"
        Clean Scandinavian 4-column hairline grid
   ===================================================================== -->
   <section id="our-values" class="bg-bright-white border-b hairline">
@@ -466,7 +466,7 @@
   </section>
 
   <!-- =====================================================================
-5. WHAT WE OFFER (SIZES & ESSENTIALS)
+       5. WHAT WE OFFER (SIZES & ESSENTIALS)
        Restored Interactive Pill Selector + Detail Card
   ===================================================================== -->
   <section id="what-we-offer" class="bg-winter-white border-b hairline relative overflow-hidden">
@@ -544,7 +544,7 @@
   </section>
 
   <!-- =====================================================================
-6. WHERE YOU'LL FIND US (LOCATIONS)
+       6. WHERE YOU'LL FIND US (LOCATIONS)
        Balanced centered wrap (zero orphan empty gap)
   ===================================================================== -->
   <section id="locations" class="bg-bright-white border-b hairline">
@@ -642,7 +642,7 @@
   </section>
 
   <!-- =====================================================================
-7. OUR STORY — "FROM ONE ADVENTURE-LOVING MOM TO ANOTHER"
+       7. OUR STORY — "FROM ONE ADVENTURE-LOVING MOM TO ANOTHER"
        Arched Portrait Frame + Overlapping Fern SVG + Optional Preview Upload
   ===================================================================== -->
   <section id="our-story" class="bg-winter-white border-b hairline relative">
@@ -731,7 +731,7 @@
   </section>
 
   <!-- =====================================================================
-8. PARTNER / HOST A MACHINE CALLOUT BAND
+       8. PARTNER / HOST A MACHINE CALLOUT BAND
   ===================================================================== -->
   <section class="bg-forest-black text-winter-white border-b hairline-light">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-20 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 reveal">
@@ -751,7 +751,7 @@
   </section>
 
   <!-- =====================================================================
-9. MINIMALIST FOOTER WITH EXACT ARCHED LOGO
+       9. MINIMALIST FOOTER WITH EXACT ARCHED LOGO
   ===================================================================== -->
   <footer class="bg-forest-black text-winter-white relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-16">
@@ -780,6 +780,7 @@
           <a href="#our-values" class="hover:text-winter-white transition-colors">Our Values</a>
           <a href="#locations" class="hover:text-winter-white transition-colors">Locations</a>
           <a href="#our-story" class="hover:text-winter-white transition-colors">Our Story</a>
+          <button onclick="openConnectModal()" class="hover:text-winter-white transition-colors">Connect with Us</button>
           <button onclick="openPartnerModal()" class="text-kraft-light hover:text-winter-white transition-colors">Host a Machine</button>
         </nav>
 
@@ -793,7 +794,7 @@
   </footer>
 
   <!-- =====================================================================
-       PARTNER INQUIRY MODAL
+       PARTNER INQUIRY MODAL (Routes to partnerships@thediaperstop.com)
   ===================================================================== -->
   <div id="partnerModal" class="hidden fixed inset-0 z-50 bg-forest-black/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-winter-white border hairline rounded-3xl max-w-md w-full p-7 sm:p-9 shadow-2xl relative">
@@ -831,9 +832,9 @@
         <div class="w-12 h-12 rounded-full bg-forest-black text-winter-white mx-auto flex items-center justify-center">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
         </div>
-        <h3 class="font-serif-editorial text-2xl text-forest-black">Thank You.</h3>
+        <h3 class="font-serif-editorial text-2xl text-forest-black">Draft Ready.</h3>
         <p class="text-sm text-forest-black/75 font-light">
-          We've received your inquiry and look forward to connecting with you soon.
+          Your email app should open addressed to <span class="font-medium text-forest-black">partnerships@thediaperstop.com</span>.
         </p>
         <button onclick="closePartnerModal()" class="bg-forest-black text-winter-white text-xs uppercase tracking-[0.16em] px-6 py-3 rounded-full">
           Return to Site
@@ -843,7 +844,57 @@
   </div>
 
   <!-- =====================================================================
-       JAVASCRIPT: Scroll Choreography, What We Offer Pills, Locations & Modal
+       CONNECT WITH US MODAL (Routes to hello@thediaperstop.com)
+  ===================================================================== -->
+  <div id="connectModal" class="hidden fixed inset-0 z-50 bg-forest-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-winter-white border hairline rounded-3xl max-w-md w-full p-7 sm:p-9 shadow-2xl relative">
+      <button onclick="closeConnectModal()" aria-label="Close Modal" class="absolute top-5 right-5 w-9 h-9 rounded-full border hairline flex items-center justify-center text-forest-black hover:bg-forest-black hover:text-winter-white transition-colors">
+        ✕
+      </button>
+
+      <div id="connectFormWrap">
+        <p class="text-[11px] uppercase tracking-[0.2em] text-moss-sage font-semibold mb-2">Have a Suggestion?</p>
+        <h3 class="font-serif-editorial text-2xl text-forest-black mb-2">Connect With Us</h3>
+        <p class="text-sm text-forest-black/70 font-light mb-6">
+          Help us learn as we grow—send a note, suggestion, or question directly to our team.
+        </p>
+
+        <form onsubmit="submitConnectForm(event)" class="space-y-4">
+          <div>
+            <label for="connectName" class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Your Name</label>
+            <input type="text" id="connectName" required placeholder="Jane Doe" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
+          </div>
+          <div>
+            <label for="connectEmail" class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Your Email</label>
+            <input type="email" id="connectEmail" required placeholder="you@example.com" class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black" />
+          </div>
+          <div>
+            <label for="connectMessage" class="block text-xs uppercase tracking-[0.14em] text-forest-black/70 mb-1.5">Message</label>
+            <textarea id="connectMessage" rows="4" required placeholder="Share your thoughts or suggestions..." class="w-full bg-bright-white border hairline rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-forest-black resize-y"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-forest-black text-winter-white text-xs uppercase tracking-[0.16em] font-medium py-4 rounded-full hover:bg-forest-deep transition-colors mt-2">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <div id="connectSuccess" class="hidden text-center py-6 space-y-4">
+        <div class="w-12 h-12 rounded-full bg-forest-black text-winter-white mx-auto flex items-center justify-center">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <h3 class="font-serif-editorial text-2xl text-forest-black">Draft Ready.</h3>
+        <p class="text-sm text-forest-black/75 font-light">
+          Your email app should open addressed to <span class="font-medium text-forest-black">hello@thediaperstop.com</span>.
+        </p>
+        <button onclick="closeConnectModal()" class="bg-forest-black text-winter-white text-xs uppercase tracking-[0.16em] px-6 py-3 rounded-full">
+          Return to Site
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: Scroll Choreography, What We Offer Pills, Locations & Modals
   ===================================================================== -->
   <script>
     function toggleMobileMenu() {
@@ -976,7 +1027,7 @@
       reader.readAsDataURL(file);
     }
 
-    // 5. PARTNER MODAL
+    // 5. PARTNER MODAL (Routes to partnerships@thediaperstop.com)
     function openPartnerModal() {
       document.getElementById('partnerModal').classList.remove('hidden');
       document.getElementById('partnerFormWrap').classList.remove('hidden');
@@ -987,11 +1038,45 @@
     }
     function submitPartnerForm(e) {
       e.preventDefault();
+      const inputs = e.target.querySelectorAll('input');
+      const name = inputs[0]?.value.trim() || '';
+      const venue = inputs[1]?.value.trim() || '';
+      const email = inputs[2]?.value.trim() || '';
+
+      const subject = `Host a Machine Inquiry — ${venue || name}`;
+      const body = `Name: ${name}\nVenue / Organization: ${venue}\nEmail: ${email}\n\nI'm interested in hosting The Diaper Stop.`;
+
       document.getElementById('partnerFormWrap').classList.add('hidden');
       document.getElementById('partnerSuccess').classList.remove('hidden');
+
+      window.location.href = `mailto:partnerships@thediaperstop.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
 
-    // 6. SCROLL REVEAL
+    // 6. CONNECT WITH US MODAL (Routes to hello@thediaperstop.com)
+    function openConnectModal() {
+      document.getElementById('connectModal').classList.remove('hidden');
+      document.getElementById('connectFormWrap').classList.remove('hidden');
+      document.getElementById('connectSuccess').classList.add('hidden');
+    }
+    function closeConnectModal() {
+      document.getElementById('connectModal').classList.add('hidden');
+    }
+    function submitConnectForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('connectName').value.trim();
+      const email = document.getElementById('connectEmail').value.trim();
+      const message = document.getElementById('connectMessage').value.trim();
+
+      const subject = `Connect With Us — ${name}`;
+      const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+
+      document.getElementById('connectFormWrap').classList.add('hidden');
+      document.getElementById('connectSuccess').classList.remove('hidden');
+
+      window.location.href = `mailto:hello@thediaperstop.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    // 7. SCROLL REVEAL
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) entry.target.classList.add('visible');
